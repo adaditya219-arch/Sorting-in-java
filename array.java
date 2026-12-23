@@ -24,8 +24,8 @@ public class array {
                 
             }
         }
-         System.out.println("the min number is "+min);
-         System.out.println("the maximum number is"+max);
+         System.out.println("The min number is: "+min);
+         System.out.println("The maximum number is: "+max);
         sc.close();
        }
     
