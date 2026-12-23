@@ -7,7 +7,7 @@ public class array {
         int size= sc.nextInt();
         int number[] =new int[size]; 
         for(int i =0;i<size;i++){
-        number[i] =sc.nextInt();;    
+        number[i] =sc.nextInt();   
         }
 
         
